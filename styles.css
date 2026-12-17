@@ -3,9 +3,30 @@ body {
     text-align: center;
     background-image: url('BackgroundOffice.png');
     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, nav a {
+    font-family: 'VT323', monospace;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.45rem;
 }
 
 header img {
@@ -19,7 +40,7 @@ nav {
     background-color: rgba(55, 10, 10, 0.8);
     padding: 1rem;
     border: 1px solid #fff;
-    width: 70%;
+    width: 80%;
 }
 
 nav ul {
@@ -30,11 +51,106 @@ nav ul {
     list-style: none;
 }
 
+nav a {
+    color: #f1eaea;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    transition: color 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+    font-size: 1.35rem;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #ffb3b3;
+    transform: translateY(-2px); /* Pequeño desplazamiento vertical */
+    text-shadow: 0 0 8px rgba(255, 80, 80, 0.6);
+}
+
 main {
-    background-color: rgba(255, 255, 255, 0.8);
-    padding: 2rem;
+    background-color: rgba(20, 14, 14, 0.9);
+    color: #f1eaea;
+    padding: 1rem;
     margin: 1rem;
-    border-radius: 10px;
-    width: 70%;
+    width: 80%;
     text-align: left;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 2rem;
+    border: 1px solid #fff;
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contenedor en rejilla para las tarjetas destacadas */
+.seccions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Tarjeta más visible y con contraste respecto al fondo de <main> */
+.tarjeta-destacada {
+    background-color: rgba(75, 14, 14, 0.92);
+    border: 1px solid #ff6b6b;
+    border-left: 4px solid #ff3b3b;
+    border-radius: 4px;
+    padding: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.6rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.tarjeta-destacada:hover,
+.tarjeta-destacada:focus-within {
+    transform: translateY(-4px) scale(1.01);
+    border-color: #ffd6d6;
+    background-color: rgba(95, 18, 18, 0.96);
+    box-shadow: 0 8px 22px rgba(255, 59, 59, 0.25);
+}
+
+.tarjeta-destacada h3 {
+    margin: 0;
+    color: #fff0f0;
+}
+
+.tarjeta-destacada p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Enlace o botón dentro de la tarjeta para que invite a entrar */
+.tarjeta-destacada a {
+    align-self: flex-start;
+    margin-top: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 214, 214, 0.6);
+    border-radius: 3px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.tarjeta-destacada a:hover,
+.tarjeta-destacada a:focus-visible {
+    background-color: #ff3b3b;
+    color: #140e0e;
+    transform: translateX(2px);
+}
+
+aside {
+    background-color: rgba(55, 10, 10, 0.8);
+    padding: 1rem;
+    border: 1px solid #fff;
 }
