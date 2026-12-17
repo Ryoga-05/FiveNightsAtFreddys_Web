@@ -1,11 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    
+    <header>
+        <a href="Inici.html">
+            <img src="Five_Nights_at_Freddy's.png" alt="Pagina d'Inici">
+        </a>
+    </header>
+
+    <nav aria-label="Navegació principal">
+        <ul>
+            <li><a href="index.html" aria-current="page">Inici</a></li>
+            <li><a href="jocs.html">Jocs</a></li>
+            <li><a href="personatges.html">Personatges</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="enllacos.html">Enllaços d'interès</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <h1>Benvinguts al torn de nit</h1>
+            <p>
+                <em>Five Nights at Freddy's</em> és una franquícia de terror i
+                supervivència creada el 2014 per Scott Cawthon, on encarnes un
+                vigilant nocturn que ha de resistir de les 12 AM a les 6 AM.
+            </p>
+            <p>
+                Vigila les càmeres, controla l'energia disponible i reacciona als
+                moviments dels animatrònics per completar cada nit.
+            </p>
+            <section aria-labelledby="seccions-destacades">
+                <h2 id="seccions-destacades">Seccions destacades</h2>
+                <div>
+                    <article>
+                        <h3>Jocs</h3>
+                        <p>Explora els títols de la saga i les seves mecàniques.</p>
+                        <a href="jocs.html">Anar a Jocs</a>
+                    </article>
+                    <article>
+                        <h3>Personatges</h3>
+                        <p>Coneix els animatrònics i personatges clau de la història.</p>
+                        <a href="personatges.html">Anar a Personatges</a>
+                    </article>
+                    <article>
+                        <h3>Galeria</h3>
+                        <p>Recull visual d'imatges i escenaris de la temàtica.</p>
+                        <a href="galeria.html">Anar a Galeria</a>
+                    </article>
+                </div>
+            </section>
+        </article>
+
+        <!-- Contingut secundari -->
+        <aside aria-label="Informació addicional">
+            <section>
+                <h2>Dades ràpides</h2>
+                <dl>
+                    <dt>Creador</dt>
+                    <dd>Scott Cawthon</dd>
+                    <dt>Any d'origen</dt>
+                    <dd>2014</dd>
+                    <dt>Torn habitual</dt>
+                    <dd>12:00 AM – 6:00 AM</dd>
+                </dl>
+            </section>
+            <section>
+                <h2>Enllaços ràpids</h2>
+                <p>Consulta recursos i llocs relacionats a la secció d'enllaços.</p>
+                <a href="enllacos.html">Veure enllaços d'interès</a>
+            </section>
+        </aside>
+    </main>
 </body>
+
 </html>
