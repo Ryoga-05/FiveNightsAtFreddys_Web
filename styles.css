@@ -107,7 +107,7 @@ article h1 {
     padding: 1.1rem;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 0.6rem;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
     transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
@@ -124,6 +124,14 @@ article h1 {
 .tarjeta-destacada h3 {
     margin: 0;
     color: #fff0f0;
+}
+
+.personatge-imatge {
+    display: block;
+    width: 112px;
+    height: 150px;
+    margin: 0.35rem auto;
+    object-fit: contain;
 }
 
 .tarjeta-destacada p {
@@ -163,6 +171,158 @@ aside {
 
 aside h2 {
     margin-top: 0;
+}
+
+.dades-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    border-bottom: 1px solid rgba(255, 107, 107, 0.4);
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.85rem;
+}
+
+.dades-header h2 {
+    margin: 0;
+}
+
+/* Filas de datos */
+.dades-list {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.dada-item {
+    background-color: rgba(20, 14, 14, 0.55);
+    border-left: 3px solid rgba(255, 59, 59, 0.65);
+    border-radius: 3px;
+    padding: 0.45rem 0.65rem;
+    transition: background-color 0.2s ease, border-left-color 0.2s ease, transform 0.2s ease;
+}
+
+.dada-item:hover {
+    background-color: rgba(95, 18, 18, 0.65);
+    border-left-color: #ffd6d6;
+    transform: translateX(3px);
+}
+
+.dades-list dt {
+    font-family: 'VT323', monospace;
+    font-size: 1.15rem;
+    letter-spacing: 0.8px;
+    color: #ffb3b3;
+    line-height: 1.1;
+}
+
+.dades-list dd {
+    margin: 0.15rem 0 0 0;
+    font-size: 0.9rem;
+    color: #f1eaea;
+}
+
+/* Frase gancho final */
+.dades-cta {
+    margin: 1rem 0 0 0;
+    padding-top: 0.7rem;
+    border-top: 1px dashed rgba(255, 255, 255, 0.2);
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #ffd6d6;
+}
+
+.enllacos-rapid {
+    margin-top: 1.2rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid rgba(255, 107, 107, 0.35);
+}
+
+.enllacos-rapid a {
+    display: inline-block;
+    color: #ffb3b3;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 179, 179, 0.5);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.enllacos-rapid a:hover,
+.enllacos-rapid a:focus-visible {
+    color: #fff;
+    border-color: #fff;
+}
+
+.aside-jocs {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.aside-bloc {
+    background-color: rgba(20, 14, 14, 0.55);
+    border: 1px solid rgba(255, 107, 107, 0.35);
+    border-left: 3px solid #ff3b3b;
+    border-radius: 4px;
+    padding: 0.9rem;
+}
+
+.aside-bloc h2 {
+    margin: 0 0 0.5rem 0;
+    color: #fff0f0;
+}
+
+.aside-bloc p {
+    margin: 0 0 0.6rem 0;
+    font-size: 0.92rem;
+}
+
+.aside-bloc p:last-child {
+    margin-bottom: 0;
+}
+
+.mecàniques-llista {
+    margin: 0.5rem 0 0 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+}
+
+.mecàniques-llista strong {
+    color: #ffb3b3;
+}
+
+/* Botones claros en lugar de enlaces morados por defecto */
+.aside-botons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-top: 0.75rem;
+}
+
+.aside-botons a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #fff;
+    background-color: rgba(95, 18, 18, 0.85);
+    border: 1px solid rgba(255, 179, 179, 0.55);
+    border-radius: 4px;
+    padding: 0.45rem 0.75rem;
+    transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+
+.aside-botons a:hover,
+.aside-botons a:focus-visible {
+    background-color: #ff3b3b;
+    color: #140e0e;
+    border-color: #ffd6d6;
+    transform: translateX(3px);
 }
 
 .galeria-grid figure {
